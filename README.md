@@ -1,6 +1,6 @@
 # @travelerdev/orpc-fastify
 
-A Fastify plugin for integrating [ORPC](https://github.com/orpc/orpc) (Object Remote Procedure Call) with Fastify servers. This package provides seamless integration between ORPC's type-safe RPC system and Fastify's high-performance web framework.
+A Fastify plugin for integrating [ORPC](https://orpc.unnoq.com/) with Fastify servers. This package provides seamless integration between ORPC's type-safe RPC system and Fastify's high-performance web framework.
 
 ## Features
 
@@ -137,38 +137,6 @@ await fastify.register(orpc, {
   createContext: async ({ req }) => ({}),
 });
 ```
-
-## Development
-
-```bash
-# Install dependencies
-yarn install
-
-# Build the project
-yarn build
-
-# Run tests
-yarn test
-
-# Run tests in watch mode
-yarn test:watch
-
-# Run tests with coverage
-yarn test:coverage
-
-# Lint code
-yarn lint
-
-# Fix linting issues
-yarn lint:fix
-
-# Clean build artifacts
-yarn clean
-```
-
-## License
-
-This package is part of the TravelerDev ecosystem and is private.
 
 ## Related Packages
 
