@@ -1,0 +1,15 @@
+{
+  "extends": "@travelerdev/typescript-config/ts-library.json",
+  "compilerOptions": {
+    "baseUrl": "src",
+    "outDir": "dist"
+  },
+  "include": ["src"],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "**/*spec.ts",
+    "**/__tests__/**/*",
+    "**/*.test.*"
+  ]
+}
